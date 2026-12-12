@@ -1,0 +1,178 @@
+[
+ {
+  "n": "01",
+  "name": "14.01 The Burning Street",
+  "nav": "The Burning Street",
+  "img": "abtl-e14-14-01-burning-street.webp",
+  "walls": "e14-01-burning-street.walls.json",
+  "tokens": [
+   "burning-man"
+  ],
+  "lights": [
+   [
+    60,
+    26,
+    40,
+    15,
+    "#ff7a1a"
+   ]
+  ]
+ },
+ {
+  "n": "02",
+  "name": "14.02 The Stampede",
+  "nav": "The Stampede",
+  "img": "abtl-e14-14-02-stampede.webp",
+  "walls": "e14-02-stampede.walls.json",
+  "tokens": [],
+  "lights": []
+ },
+ {
+  "n": "03",
+  "name": "14.03 The Drowned Underpass",
+  "nav": "The Drowned Underpass",
+  "img": "abtl-e14-14-03-drowned-underpass.webp",
+  "walls": "e14-03-drowned-underpass.walls.json",
+  "tokens": [
+   "drowned-hands"
+  ],
+  "lights": []
+ },
+ {
+  "n": "04",
+  "name": "14.04 The Runaway Lorry",
+  "nav": "The Runaway Lorry",
+  "img": "abtl-e14-14-04-runaway-lorry.webp",
+  "walls": "e14-04-runaway-lorry.walls.json",
+  "tokens": [
+   "gassed-officer",
+   "gassed-officer",
+   "gassed-officer"
+  ],
+  "lights": [
+   [
+    78,
+    46,
+    25,
+    8,
+    "#ff9a40"
+   ]
+  ]
+ },
+ {
+  "n": "05",
+  "name": "14.05 The Mob",
+  "nav": "The Mob",
+  "img": "abtl-e14-14-05-the-mob.webp",
+  "walls": "e14-05-the-mob.walls.json",
+  "tokens": [
+   "the-mob"
+  ],
+  "lights": [
+   [
+    77,
+    28,
+    40,
+    15,
+    "#ff7a1a"
+   ]
+  ]
+ },
+ {
+  "n": "06",
+  "name": "14.06 The Barricade",
+  "nav": "The Barricade",
+  "img": "abtl-e14-14-06-barricade.webp",
+  "walls": "e14-06-barricade.walls.json",
+  "tokens": [],
+  "lights": [
+   [
+    85,
+    30,
+    30,
+    10,
+    "#ff7a1a"
+   ]
+  ]
+ },
+ {
+  "n": "07",
+  "name": "14.07 The Arcade",
+  "nav": "The Arcade",
+  "img": "abtl-e14-14-07-the-arcade.webp",
+  "walls": "e14-07-the-arcade.walls.json",
+  "tokens": [],
+  "lights": []
+ },
+ {
+  "n": "08",
+  "name": "14.08 The Sinkhole",
+  "nav": "The Sinkhole",
+  "img": "abtl-e14-14-08-sinkhole.webp",
+  "walls": "e14-08-sinkhole.walls.json",
+  "tokens": [
+   "the-gullet"
+  ],
+  "lights": []
+ },
+ {
+  "n": "09",
+  "name": "14.09 Dragon Fire",
+  "nav": "Dragon Fire",
+  "img": "abtl-e14-14-09-dragon-fire.webp",
+  "walls": "e14-09-dragon-fire.walls.json",
+  "tokens": [],
+  "lights": [
+   [
+    42,
+    10,
+    35,
+    12,
+    "#ff7a1a"
+   ],
+   [
+    108,
+    15,
+    30,
+    10,
+    "#ff7a1a"
+   ],
+   [
+    70,
+    58,
+    25,
+    8,
+    "#ff7a1a"
+   ]
+  ]
+ },
+ {
+  "n": "10",
+  "name": "14.10 The Butcher",
+  "nav": "The Butcher",
+  "img": "abtl-e14-14-10-the-butcher.webp",
+  "walls": "e14-10-the-butcher.walls.json",
+  "tokens": [
+   "the-butcher"
+  ],
+  "lights": []
+ },
+ {
+  "n": "11",
+  "name": "14.11 The Low Street",
+  "nav": "The Low Street",
+  "img": "abtl-e14-14-11-low-street.webp",
+  "walls": "e14-11-low-street.walls.json",
+  "tokens": [],
+  "lights": []
+ },
+ {
+  "n": "12",
+  "name": "14.12 The Thing in the Fog",
+  "nav": "The Thing in the Fog",
+  "img": "abtl-e14-14-12-thing-in-the-fog.webp",
+  "walls": "e14-12-thing-in-the-fog.walls.json",
+  "tokens": [],
+  "lights": []
+ }
+]

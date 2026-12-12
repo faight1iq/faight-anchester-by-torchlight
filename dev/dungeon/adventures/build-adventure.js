@@ -37,7 +37,7 @@ const subIds = (ids = []) => {
 };
 const inFolders = (coll, ids) => { const s = subIds(ids); return coll.filter(d => d.folder && s.has(d.folder.id)); };
 
-const scenes = new Map(), journals = new Map(), actors = new Map(), playlists = new Map();
+const scenes = new Map(), journals = new Map(), actors = new Map(), playlists = new Map(), macros = new Map();
 // Source-tracking ids (_stats.compendiumSource, duplicateSource, exportSource) point at the
 // documents a copy was made from. They are not real links, so they are cleared everywhere.
 const strip = o => {
@@ -50,6 +50,7 @@ const strip = o => {
   return o;
 };
 const clean = d => strip(d.toObject());
+const missing = [];
 const add = (map, doc) => { if (doc && !map.has(doc.id)) map.set(doc.id, doc); };
 
 inFolders(game.scenes, cfg.sceneFolders).forEach(d => add(scenes, d));
@@ -60,9 +61,9 @@ inFolders(game.actors, cfg.actorFolders).forEach(d => add(actors, d));
 (cfg.extraActors || []).forEach(id => add(actors, game.actors.get(id)));
 inFolders(game.playlists, cfg.playlistFolders).forEach(d => add(playlists, d));
 (cfg.extraPlaylists || []).forEach(id => add(playlists, game.playlists.get(id)));
+(cfg.extraMacroNames || []).forEach(n => { const m = game.macros.getName(n); if (m) add(macros, m); else missing.push(`macro ${n}`); });
 
 const pulled = { actors: [], journals: [], playlists: [] };
-const missing = [];
 const dropped = []; // player-character tokens: test tokens, never shipped
 for (const s of scenes.values()) {
   for (const t of s.tokens) {
@@ -96,7 +97,7 @@ for (let grew = true; grew;) {
 // New ids for every top-level document and the root folders.
 const map = new Map();
 const nid = old => { if (!map.has(old)) map.set(old, foundry.utils.randomID()); return map.get(old); };
-for (const c of [scenes, journals, actors, playlists]) for (const id of c.keys()) nid(id);
+for (const c of [scenes, journals, actors, playlists, macros]) for (const id of c.keys()) nid(id);
 
 // Folders: each document keeps its real world folder, and every ancestor of that folder is shipped too,
 // with the world folder ids. Importing into this world files the documents into the existing folders;
@@ -111,6 +112,7 @@ const data = {
   journal: prep(journals),
   actors: prep(actors),
   playlists: prep(playlists),
+  macros: prep(macros),
 };
 
 // Rewrite every old id to its new id, inside all copies.
@@ -138,7 +140,7 @@ const adv = {
   sort: cfg.sort ?? 0,
   folders: [...folderMap.values()].map(f => { const o = f.toObject(); delete o._stats; return o; }),
   ...out,
-  items: [], tables: [], macros: [], cards: [], combats: [],
+  items: [], tables: [], cards: [], combats: [],
   flags: { [M]: { adventure: cfg.code } },
 };
 
@@ -146,7 +148,7 @@ const report = {
   name: cfg.name, img: adv.img,
   scenes: [...scenes.values()].map(d => d.name).sort(),
   journals: [...journals.values()].map(d => d.name).sort(),
-  actors: actors.size, playlists: [...playlists.values()].map(d => d.name),
+  actors: actors.size, macros: [...macros.values()].map(d => d.name), playlists: [...playlists.values()].map(d => d.name),
   pulled, missing, dropped, linksOutside: [...outside],
 };
 if (cfg.dry) return report;

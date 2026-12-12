@@ -252,5 +252,26 @@
   "img": "modules/faight-anchester-by-torchlight/assets/scenes/adventure-covers/abtl-e13-adventure-cover.webp",
   "caption": "Episode Thirteen. Level 17. The Basement.",
   "sort": 13001
+ },
+ {
+  "code": "E14",
+  "name": "E14: Two Minutes to Midnight",
+  "sceneFolders": [
+   "gcGuOh2Mkx7pRdSY"
+  ],
+  "journalFolders": [
+   "An7gmSi1fxk5rkeC"
+  ],
+  "actorFolders": [
+   "UTUZNBSzSG4jtCTa"
+  ],
+  "extraMacroNames": [
+   "E14: Place the Tea Kettle",
+   "E14: Dismount from the Tea Kettle",
+   "E14: Toggle Fire (this scene)"
+  ],
+  "img": "modules/faight-anchester-by-torchlight/assets/scenes/adventure-covers/abtl-e14-adventure-cover.webp",
+  "caption": "Episode Fourteen. Level 18. The City.",
+  "sort": 14001
  }
 ]

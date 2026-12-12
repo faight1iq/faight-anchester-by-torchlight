@@ -1,0 +1,54 @@
+[
+ {
+  "name": "14.00 Two Minutes to Midnight",
+  "html": "<h2>Two Minutes to Midnight</h2><p>Level 18. The players leave Hawthorne Greens into a midday sky as black as night. The gas Orme's fans vented is falling with the rain, driving the city mad. Rook and the Tea Kettle are waiting outside.</p><h3>Scene 1: The run to the docks</h3><p>A hex crawl across the city, like Paschendale. In each hex, roll or choose one of the twelve encounters (14.01 to 14.12); not every encounter is a fight. Each encounter has its own battle map.</p><h3>Scene 2: The docks</h3><p>The Special Police hold the docks; the players are driven back and cannot get a ship. (To build.)</p><h3>Scene 3: The airship</h3><p>Sir Reginald Stowe's airship picks them up. He owes them. (To build.)</p><p><i>Open: hex map, Doom Counter, the Thing in the Fog.</i></p>"
+ },
+ {
+  "name": "14.01 The Burning Street",
+  "html": "<p><i>Hazard.</i></p><blockquote><p>A burst gas main has filled the street with fire from wall to wall. A man walks out of the flames, burning and laughing, and reaches for the Kettle.</p></blockquote><ul><li><p><b>Go through.</b> DC 19 Dexterity save for everyone exposed, 33 (6d10) fire, half on a success.</p></li><li><p><b>Go around.</b> Costs a hex.</p></li><li><p><b>The Burning Man</b> grabs one player (escape DC 18 Strength or Athletics) and deals 11 (2d10) fire each round until he is broken off or put down.</p></li></ul>"
+ },
+ {
+  "name": "14.02 The Stampede",
+  "html": "<p><i>Hazard.</i></p><blockquote><p>Hundreds of people flee down the middle of the road, screaming and blind with panic.</p></blockquote><ul><li><p><b>Push through.</b> DC 18 Intimidation, Animal Handling or Rook's driving parts them. On a failure the Kettle hits people, and every player makes a DC 16 Wisdom save or gains a Tormenting Hex.</p></li><li><p><b>Wait.</b> Costs a hex.</p></li></ul>"
+ },
+ {
+  "name": "14.03 The Drowned Underpass",
+  "html": "<p><i>Combat.</i></p><blockquote><p>Black water fills the road under a viaduct. Faces float just below the surface, and when the Kettle enters, hands come up for the wheels.</p></blockquote><ul><li><p><b>Drowned Hands</b> grapple and drag players under.</p></li><li><p>The Kettle can't move until the swarm is broken or the players pull it free (DC 20 Athletics).</p></li></ul>"
+ },
+ {
+  "name": "14.04 The Runaway Lorry",
+  "html": "<p><i>Hazard, then combat.</i></p><blockquote><p>A Special Police steam lorry careens toward the Kettle. Its driver is laughing with both hands over his eyes.</p></blockquote><ul><li><p><b>Avoid it.</b> DC 19 (Rook's driving or a well-placed spell). On a failure the vehicles hit: 27 (5d10) bludgeoning to everyone and the Kettle loses a step.</p></li><li><p><b>In the wreck.</b> Three Gassed Special Police Officers climb out, still armed, and see the players as enemies.</p></li></ul>"
+ },
+ {
+  "name": "14.05 The Mob",
+  "html": "<p><i>Combat or social.</i></p><blockquote><p>A gassed crowd with torches surrounds the Kettle and rocks it. People drop from the roofs onto it, clawing at the windows and screaming the players' names.</p></blockquote><ul><li><p><b>The Mob</b> (swarm). Fire spreads to the Kettle on a failed save.</p></li><li><p><b>Alternative.</b> DC 20 Performance or Persuasion turns the mob's madness onto something else. They follow anything loud.</p></li></ul>"
+ },
+ {
+  "name": "14.06 The Barricade",
+  "html": "<p><i>Social.</i></p><blockquote><p>Terrified citizens have walled off their street with furniture and set it alight. They throw bottles at anything that comes near.</p></blockquote><ul><li><p>They aren't gassed, only afraid. <b>DC 17 Persuasion or Insight:</b> they open a gap and know a clear route (skip the next hex's encounter).</p></li><li><p><b>Force through.</b> DC 18 Athletics or magic, and the people behind the barricade fight back. Killing any of them costs every player a Hex on Charisma.</p></li></ul>"
+ },
+ {
+  "name": "14.07 The Arcade",
+  "html": "<p><i>Hazard.</i></p><blockquote><p>The only way through is a glass-roofed shopping arcade. The roof is coming down, and shoppers run through the falling glass, bleeding.</p></blockquote><ul><li><p><b>Drive it.</b> Three rounds, each with a DC 18 Dexterity save, 22 (4d10) slashing on a failure.</p></li><li><p>A player can shield the cab (an action, DC 19 Athletics or a spell), which removes the save for everyone that round.</p></li></ul>"
+ },
+ {
+  "name": "14.08 The Sinkhole",
+  "html": "<p><i>Combat.</i></p><blockquote><p>The road gives way under the rear wheels. The Kettle hangs over the sewer by its front axle, and something in the dark below pulls at it.</p></blockquote><ul><li><p><b>The Gullet</b> drags the Kettle down a little more each round.</p></li><li><p>After 3 rounds the Kettle falls unless it is winched out (DC 20 Athletics or Tinker's Tools) or the Gullet is driven off.</p></li></ul>"
+ },
+ {
+  "name": "14.09 Dragon Fire",
+  "html": "<p><i>Hazard.</i></p><blockquote><p>A dragon passes low over the rooftops and sets the street ahead burning. People run out of the doorways on fire.</p></blockquote><ul><li><p>Every player: <b>DC 19 Dexterity save</b>, 44 (8d10) fire, half on a success.</p></li><li><p><b>Hide</b> (DC 18 Stealth for the whole Kettle): the dragon doesn't turn back. On a failure it makes a second pass.</p></li></ul>"
+ },
+ {
+  "name": "14.10 The Butcher",
+  "html": "<p><i>Combat.</i></p><blockquote><p>A man with a cleaver stands over a family pinned under a crushed carriage. He turns toward them.</p></blockquote><ul><li><p><b>The Butcher</b> is fast and hits hard, but he is still a man.</p></li><li><p>If the players drive on, the family dies, and every player makes a DC 16 Wisdom save or gains a Nox on Wisdom.</p></li></ul>"
+ },
+ {
+  "name": "14.11 The Low Street",
+  "html": "<p><i>Hazard.</i></p><blockquote><p>The gas has pooled at the bottom of the hill, thick and green. Inside it, people dance.</p></blockquote><ul><li><p><b>Drive through.</b> Every player makes a DC 19 Wisdom save. On a failure they take 22 (4d10) psychic damage, and for one round they want to get out and dance.</p></li><li><p><b>Go over the hill instead.</b> Costs a hex.</p></li></ul>"
+ },
+ {
+  "name": "14.12 The Thing in the Fog",
+  "html": "<p><i>Boss or avoid.</i></p><blockquote><p>Something huge crosses the road ahead, and the screaming around it stops all at once.</p></blockquote><ul><li><p><b>Hide or wait.</b> DC 20 Stealth for the whole Kettle. On a success it passes. On a failure it notices them, and this is the scene's boss fight.</p></li><li><p>What it is: waiting on John.</p></li></ul>"
+ }
+]
