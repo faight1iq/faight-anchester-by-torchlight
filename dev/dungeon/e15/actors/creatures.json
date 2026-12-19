@@ -1,0 +1,955 @@
+[
+ {
+  "slug": "cinder-lung",
+  "name": "Cinder Lung (Young Red Dragon)",
+  "type": "dragon",
+  "size": "grg",
+  "tokenW": 22,
+  "tokenH": 8,
+  "cr": 15,
+  "hp": 198,
+  "hpFormula": "12d20 + 72",
+  "ac": 18,
+  "abilities": {
+   "str": 26,
+   "dex": 18,
+   "con": 22,
+   "int": 16,
+   "wis": 16,
+   "cha": 18
+  },
+  "saves": [
+   "dex",
+   "con",
+   "wis"
+  ],
+  "skills": {
+   "prc": 1,
+   "ste": 1
+  },
+  "speed": {
+   "walk": 30,
+   "fly": 120,
+   "hover": true
+  },
+  "senses": {
+   "blindsight": 60,
+   "darkvision": 120
+  },
+  "languages": [
+   "draconic",
+   "common"
+  ],
+  "di": [
+   "fire"
+  ],
+  "ci": [],
+  "dr": [],
+  "align": "Lawful Evil",
+  "img": "cinder-lung",
+  "bio": "<p><em>Brute. Sets the ship on fire.</em></p><p><strong>Young Dragon (life stage).</strong> A Zeshagu lung dragon of the Young stage: serpentine body, long legs, small spines along its back. It flies through its qi. Gargantuan; on the Atlas it is about 80 feet long; its flying token is 22 by 8 squares (55 by 20 feet).</p><p><strong>Disposition: Raider.</strong> Opens with its breath if charged, fights for two rounds, then flies into the nearest cloud tower and is gone. It leaves at once if it drops below half its hit points.</p>",
+  "spellDC": 18,
+  "spellAtk": 16,
+  "cantrip": "Fire Bolt",
+  "spells": [
+   "Scorching Ray",
+   "Fireball"
+  ],
+  "items": [
+   {
+    "kind": "feat",
+    "name": "Young Dragon",
+    "desc": "<p><strong>Young Dragon (life stage).</strong> A Zeshagu lung dragon of the Young stage: serpentine body, long legs, small spines along its back. It flies through its qi. Gargantuan; on the Atlas it is about 80 feet long; its flying token is 22 by 8 squares (55 by 20 feet).</p>",
+    "act": null,
+    "icon": "icons/creatures/reptiles/dragon-horned-blue.webp",
+    "recharge": null
+   },
+   {
+    "kind": "feat",
+    "name": "Disposition: Raider",
+    "desc": "<p><strong>Disposition: Raider.</strong> Opens with its breath if charged, fights for two rounds, then flies into the nearest cloud tower and is gone. It leaves at once if it drops below half its hit points.</p>",
+    "act": null,
+    "icon": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
+    "recharge": null
+   },
+   {
+    "kind": "attack",
+    "name": "Furnace Bite",
+    "bonus": 16,
+    "reach": 10,
+    "dmg": "10d8",
+    "types": [
+     "fire"
+    ],
+    "desc": "<p><em>Melee Attack Roll:</em> +16, reach 10 ft. <em>Hit:</em> 45 (10d8) fire damage.</p>",
+    "icon": "icons/creatures/abilities/mouth-teeth-fire-orange.webp",
+    "recharge": null,
+    "act": "action"
+   },
+   {
+    "kind": "save",
+    "name": "Kindling Breath",
+    "ab": "dex",
+    "dc": 18,
+    "dmg": "20d8",
+    "types": [
+     "fire"
+    ],
+    "desc": "<p>60-foot cone. Dexterity saving throw, DC 18. <em>Failure:</em> 90 (20d8) fire damage. <em>Success:</em> half damage.</p><p>The deck, sails and rigging in the cone catch fire. A creature that starts its turn in a burning 5-foot square takes 22 (5d8) fire damage. A creature puts out one square with an action (a bucket from the rail, a blanket, a cloak). Burning squares spread 5 feet at the end of each round until put out.</p>",
+    "onSave": "half",
+    "icon": "icons/magic/fire/beam-jet-stream-embers.webp",
+    "recharge": 5,
+    "tmpl": [
+     "cone",
+     60
+    ],
+    "act": "action"
+   },
+   {
+    "kind": "feat",
+    "name": "Climb on the Heat",
+    "desc": "<p>The dragon flies up to 40 feet straight up or away from the ship. It doesn't provoke Opportunity Attacks.</p>",
+    "act": "bonus",
+    "icon": "icons/magic/fire/flame-burning-skeleton-explosion.webp",
+    "recharge": null
+   },
+   {
+    "kind": "feat",
+    "name": "Ash Shroud",
+    "desc": "<p>When the dragon is hit by a ranged attack, it exhales soot around itself. Ranged attacks against it have Disadvantage until the start of its next turn.</p>",
+    "act": "reaction",
+    "icon": "icons/magic/air/fog-gas-smoke-swirling-gray.webp",
+    "recharge": null
+   },
+   {
+    "kind": "feat",
+    "name": "Qi Spellcasting",
+    "desc": "<p>The dragon casts spells through its qi, needing no components (spell save DC 18, +16 to hit with spell attacks).</p><p><strong>At will:</strong> Fire Bolt</p><p><strong>1/day each:</strong> Scorching Ray, Fireball</p>",
+    "act": "action",
+    "icon": "icons/magic/control/energy-stream-link-spiral-blue.webp",
+    "recharge": null
+   }
+  ]
+ },
+ {
+  "slug": "thunder-lung",
+  "name": "Thunder Lung (Young Blue Dragon)",
+  "type": "dragon",
+  "size": "grg",
+  "tokenW": 22,
+  "tokenH": 8,
+  "cr": 15,
+  "hp": 198,
+  "hpFormula": "12d20 + 72",
+  "ac": 18,
+  "abilities": {
+   "str": 26,
+   "dex": 18,
+   "con": 22,
+   "int": 16,
+   "wis": 16,
+   "cha": 18
+  },
+  "saves": [
+   "dex",
+   "con",
+   "wis"
+  ],
+  "skills": {
+   "prc": 1,
+   "ste": 1
+  },
+  "speed": {
+   "walk": 30,
+   "fly": 120,
+   "hover": true
+  },
+  "senses": {
+   "blindsight": 60,
+   "darkvision": 120
+  },
+  "languages": [
+   "draconic",
+   "common"
+  ],
+  "di": [
+   "lightning"
+  ],
+  "ci": [],
+  "dr": [],
+  "align": "Lawful Evil",
+  "img": "thunder-lung",
+  "bio": "<p><em>Skirmisher. Calls down a bolt the players can see coming.</em></p><p><strong>Young Dragon (life stage).</strong> A Zeshagu lung dragon of the Young stage: serpentine body, long legs, small spines along its back. It flies through its qi. Gargantuan; on the Atlas it is about 80 feet long; its flying token is 22 by 8 squares (55 by 20 feet).</p><p><strong>Disposition: Raider.</strong> Opens with its breath if charged, fights for two rounds, then flies into the nearest cloud tower and is gone. It leaves at once if it drops below half its hit points.</p>",
+  "spellDC": 18,
+  "spellAtk": 16,
+  "cantrip": "Shocking Grasp",
+  "spells": [
+   "Thunderwave",
+   "Lightning Bolt"
+  ],
+  "items": [
+   {
+    "kind": "feat",
+    "name": "Young Dragon",
+    "desc": "<p><strong>Young Dragon (life stage).</strong> A Zeshagu lung dragon of the Young stage: serpentine body, long legs, small spines along its back. It flies through its qi. Gargantuan; on the Atlas it is about 80 feet long; its flying token is 22 by 8 squares (55 by 20 feet).</p>",
+    "act": null,
+    "icon": "icons/creatures/reptiles/dragon-horned-blue.webp",
+    "recharge": null
+   },
+   {
+    "kind": "feat",
+    "name": "Disposition: Raider",
+    "desc": "<p><strong>Disposition: Raider.</strong> Opens with its breath if charged, fights for two rounds, then flies into the nearest cloud tower and is gone. It leaves at once if it drops below half its hit points.</p>",
+    "act": null,
+    "icon": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
+    "recharge": null
+   },
+   {
+    "kind": "attack",
+    "name": "Rake",
+    "bonus": 16,
+    "reach": 10,
+    "dmg": "7d10",
+    "types": [
+     "slashing"
+    ],
+    "desc": "<p><em>Melee Attack Roll:</em> +16, reach 10 ft. <em>Hit:</em> 38 (7d10) slashing damage, and the target can't take Reactions until the start of its next turn.</p>",
+    "icon": "icons/creatures/claws/claw-talons-glowing-orange.webp",
+    "recharge": null,
+    "act": "action"
+   },
+   {
+    "kind": "save",
+    "name": "Marked by the Storm",
+    "ab": "dex",
+    "dc": 18,
+    "dmg": "14d10",
+    "types": [
+     "lightning"
+    ],
+    "desc": "<p>A crackling halo forms over one creature the dragon can see. At the start of the dragon's next turn, lightning strikes the marked creature and everything within 10 feet of it. Dexterity saving throw, DC 18. <em>Failure:</em> 76 (14d10) lightning damage, and the creature has the Deafened condition until it finishes a Long Rest (burst eardrums; <em>Lesser Restoration</em> or a medic's kit with a DC 15 Medicine check ends it). <em>Success:</em> half damage.</p><p>The marked creature knows it is marked and can move away from its friends.</p>",
+    "onSave": "half",
+    "icon": "icons/magic/lightning/bolt-strike-blue.webp",
+    "recharge": 5,
+    "tmpl": [
+     "radius",
+     10
+    ],
+    "act": "action"
+   },
+   {
+    "kind": "feat",
+    "name": "Lightning Pass",
+    "desc": "<p>The dragon flies up to 60 feet in a straight line. It doesn't provoke Opportunity Attacks this turn.</p>",
+    "act": "bonus",
+    "icon": "icons/magic/lightning/bolt-forked-blue.webp",
+    "recharge": null
+   },
+   {
+    "kind": "feat",
+    "name": "Arc",
+    "desc": "<p>When a creature within 10 feet of the dragon hits it with a metal weapon, lightning jumps to that creature: 19 (3d12) lightning damage.</p>",
+    "act": "reaction",
+    "icon": "icons/magic/lightning/bolts-salvo-clouds-sky.webp",
+    "recharge": null
+   },
+   {
+    "kind": "feat",
+    "name": "Qi Spellcasting",
+    "desc": "<p>The dragon casts spells through its qi, needing no components (spell save DC 18, +16 to hit with spell attacks).</p><p><strong>At will:</strong> Shocking Grasp</p><p><strong>1/day each:</strong> Thunderwave, Lightning Bolt</p>",
+    "act": "action",
+    "icon": "icons/magic/control/energy-stream-link-spiral-blue.webp",
+    "recharge": null
+   }
+  ]
+ },
+ {
+  "slug": "miasma-lung",
+  "name": "Miasma Lung (Young Green Dragon)",
+  "type": "dragon",
+  "size": "grg",
+  "tokenW": 22,
+  "tokenH": 8,
+  "cr": 15,
+  "hp": 198,
+  "hpFormula": "12d20 + 72",
+  "ac": 18,
+  "abilities": {
+   "str": 26,
+   "dex": 18,
+   "con": 22,
+   "int": 16,
+   "wis": 16,
+   "cha": 18
+  },
+  "saves": [
+   "dex",
+   "con",
+   "wis"
+  ],
+  "skills": {
+   "prc": 1,
+   "ste": 1
+  },
+  "speed": {
+   "walk": 30,
+   "fly": 120,
+   "hover": true
+  },
+  "senses": {
+   "blindsight": 60,
+   "darkvision": 120
+  },
+  "languages": [
+   "draconic",
+   "common"
+  ],
+  "di": [
+   "poison"
+  ],
+  "ci": [
+   "poisoned"
+  ],
+  "dr": [],
+  "align": "Lawful Evil",
+  "img": "miasma-lung",
+  "bio": "<p><em>Controller. Blinds the deck and hunts from the fog.</em></p><p><strong>Young Dragon (life stage).</strong> A Zeshagu lung dragon of the Young stage: serpentine body, long legs, small spines along its back. It flies through its qi. Gargantuan; on the Atlas it is about 80 feet long; its flying token is 22 by 8 squares (55 by 20 feet).</p><p><strong>Disposition: Raider.</strong> Opens with its breath if charged, fights for two rounds, then flies into the nearest cloud tower and is gone. It leaves at once if it drops below half its hit points.</p>",
+  "spellDC": 18,
+  "spellAtk": 16,
+  "cantrip": "Poison Spray",
+  "spells": [
+   "Misty Step",
+   "Stinking Cloud"
+  ],
+  "items": [
+   {
+    "kind": "feat",
+    "name": "Young Dragon",
+    "desc": "<p><strong>Young Dragon (life stage).</strong> A Zeshagu lung dragon of the Young stage: serpentine body, long legs, small spines along its back. It flies through its qi. Gargantuan; on the Atlas it is about 80 feet long; its flying token is 22 by 8 squares (55 by 20 feet).</p>",
+    "act": null,
+    "icon": "icons/creatures/reptiles/dragon-horned-blue.webp",
+    "recharge": null
+   },
+   {
+    "kind": "feat",
+    "name": "Disposition: Raider",
+    "desc": "<p><strong>Disposition: Raider.</strong> Opens with its breath if charged, fights for two rounds, then flies into the nearest cloud tower and is gone. It leaves at once if it drops below half its hit points.</p>",
+    "act": null,
+    "icon": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
+    "recharge": null
+   },
+   {
+    "kind": "attack",
+    "name": "Bite",
+    "bonus": 16,
+    "reach": 10,
+    "dmg": "7d10",
+    "types": [
+     "piercing"
+    ],
+    "desc": "<p><em>Melee Attack Roll:</em> +16, reach 10 ft. <em>Hit:</em> 38 (7d10) piercing damage, and the target has the Poisoned condition until the end of its next turn.</p>",
+    "icon": "icons/creatures/abilities/mouth-teeth-long-red.webp",
+    "recharge": null,
+    "act": "action"
+   },
+   {
+    "kind": "save",
+    "name": "Green Shroud",
+    "ab": "con",
+    "dc": 18,
+    "dmg": "14d10",
+    "types": [
+     "poison"
+    ],
+    "desc": "<p>The dragon breathes a 30-foot-radius cloud centred on a point within 120 feet. Constitution saving throw, DC 18, for each creature in it. <em>Failure:</em> 76 (14d10) poison damage. <em>Success:</em> half damage.</p><p>The cloud is Heavily Obscured and stays until a strong wind clears it: the helm turns the Atlas into the wind (an action and a DC 15 check with vehicles or Strength), or 1 minute passes. A creature that starts its turn in the cloud takes 19 (3d12) poison damage.</p>",
+    "onSave": "half",
+    "icon": "icons/magic/air/fog-gas-smoke-dense-green.webp",
+    "recharge": 5,
+    "tmpl": [
+     "radius",
+     30
+    ],
+    "act": "action"
+   },
+   {
+    "kind": "feat",
+    "name": "Fade",
+    "desc": "<p>While the dragon is in fog, cloud or a cloud tower, it takes the Hide action and flies up to 30 feet.</p>",
+    "act": "bonus",
+    "icon": "icons/magic/perception/silhouette-stealth-shadow.webp",
+    "recharge": null
+   },
+   {
+    "kind": "feat",
+    "name": "Slip the Net",
+    "desc": "<p>When the dragon drops below half its hit points, it flies up to 60 feet without provoking Opportunity Attacks.</p>",
+    "act": "reaction",
+    "icon": "icons/magic/movement/trail-streak-impact-blue.webp",
+    "recharge": null
+   },
+   {
+    "kind": "feat",
+    "name": "Qi Spellcasting",
+    "desc": "<p>The dragon casts spells through its qi, needing no components (spell save DC 18, +16 to hit with spell attacks).</p><p><strong>At will:</strong> Poison Spray</p><p><strong>1/day each:</strong> Misty Step, Stinking Cloud</p>",
+    "act": "action",
+    "icon": "icons/magic/control/energy-stream-link-spiral-blue.webp",
+    "recharge": null
+   }
+  ]
+ },
+ {
+  "slug": "tar-lung",
+  "name": "Tar Lung (Young Black Dragon)",
+  "type": "dragon",
+  "size": "grg",
+  "tokenW": 22,
+  "tokenH": 8,
+  "cr": 15,
+  "hp": 198,
+  "hpFormula": "12d20 + 72",
+  "ac": 18,
+  "abilities": {
+   "str": 26,
+   "dex": 18,
+   "con": 22,
+   "int": 16,
+   "wis": 16,
+   "cha": 18
+  },
+  "saves": [
+   "dex",
+   "con",
+   "wis"
+  ],
+  "skills": {
+   "prc": 1,
+   "ste": 1
+  },
+  "speed": {
+   "walk": 30,
+   "fly": 120,
+   "hover": true
+  },
+  "senses": {
+   "blindsight": 60,
+   "darkvision": 120
+  },
+  "languages": [
+   "draconic",
+   "common"
+  ],
+  "di": [
+   "acid"
+  ],
+  "ci": [],
+  "dr": [],
+  "align": "Lawful Evil",
+  "img": "tar-lung",
+  "bio": "<p><em>Ambusher and grappler. Snatches a crewman off the deck.</em></p><p><strong>Young Dragon (life stage).</strong> A Zeshagu lung dragon of the Young stage: serpentine body, long legs, small spines along its back. It flies through its qi. Gargantuan; on the Atlas it is about 80 feet long; its flying token is 22 by 8 squares (55 by 20 feet).</p><p><strong>Disposition: Raider.</strong> Opens with its breath if charged, fights for two rounds, then flies into the nearest cloud tower and is gone. It leaves at once if it drops below half its hit points.</p>",
+  "spellDC": 18,
+  "spellAtk": 16,
+  "cantrip": "Acid Splash",
+  "spells": [
+   "Darkness",
+   "Acid Arrow"
+  ],
+  "items": [
+   {
+    "kind": "feat",
+    "name": "Young Dragon",
+    "desc": "<p><strong>Young Dragon (life stage).</strong> A Zeshagu lung dragon of the Young stage: serpentine body, long legs, small spines along its back. It flies through its qi. Gargantuan; on the Atlas it is about 80 feet long; its flying token is 22 by 8 squares (55 by 20 feet).</p>",
+    "act": null,
+    "icon": "icons/creatures/reptiles/dragon-horned-blue.webp",
+    "recharge": null
+   },
+   {
+    "kind": "feat",
+    "name": "Disposition: Raider",
+    "desc": "<p><strong>Disposition: Raider.</strong> Opens with its breath if charged, fights for two rounds, then flies into the nearest cloud tower and is gone. It leaves at once if it drops below half its hit points.</p>",
+    "act": null,
+    "icon": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
+    "recharge": null
+   },
+   {
+    "kind": "attack",
+    "name": "Tar Bite",
+    "bonus": 16,
+    "reach": 10,
+    "dmg": "7d10",
+    "types": [
+     "acid"
+    ],
+    "desc": "<p><em>Melee Attack Roll:</em> +16, reach 10 ft. <em>Hit:</em> 38 (7d10) acid damage, and the target has the Grappled condition (escape DC 18).</p>",
+    "icon": "icons/creatures/abilities/mouth-teeth-sharp.webp",
+    "recharge": null,
+    "act": "action"
+   },
+   {
+    "kind": "attack",
+    "name": "Snatch and Climb",
+    "bonus": 16,
+    "reach": 10,
+    "dmg": "14d10",
+    "types": [
+     "piercing",
+     "acid"
+    ],
+    "desc": "<p><em>Melee Attack Roll:</em> +16, reach 10 ft. <em>Hit:</em> 76 (14d10) piercing and acid damage, the target has the Grappled condition (escape DC 18), and the dragon flies up to 60 feet carrying it.</p><p>If the dragon takes 40 or more damage in one turn, it drops the creature. A dropped creature away from the ship falls; a dart pilot, a rope from the rail or <em>Feather Fall</em> can catch it.</p>",
+    "icon": "icons/creatures/claws/claw-hooked-curved.webp",
+    "recharge": 5,
+    "act": "action"
+   },
+   {
+    "kind": "feat",
+    "name": "Tar Spit",
+    "desc": "<p>A 10-foot square within 60 feet becomes sticky tar: difficult terrain, and a creature that ends its turn there can't move until it frees itself with an action. A creature scrapes a square clean with an action.</p>",
+    "act": "bonus",
+    "icon": "icons/magic/acid/projectile-faceted-glob.webp",
+    "recharge": null
+   },
+   {
+    "kind": "feat",
+    "name": "Plummet",
+    "desc": "<p>When the dragon is targeted by an attack, it drops 20 feet. The attack has Disadvantage.</p>",
+    "act": "reaction",
+    "icon": "icons/magic/movement/abstract-ribbons-red-orange.webp",
+    "recharge": null
+   },
+   {
+    "kind": "feat",
+    "name": "Qi Spellcasting",
+    "desc": "<p>The dragon casts spells through its qi, needing no components (spell save DC 18, +16 to hit with spell attacks).</p><p><strong>At will:</strong> Acid Splash</p><p><strong>1/day each:</strong> Darkness, Acid Arrow</p>",
+    "act": "action",
+    "icon": "icons/magic/control/energy-stream-link-spiral-blue.webp",
+    "recharge": null
+   }
+  ]
+ },
+ {
+  "slug": "rime-lung",
+  "name": "Rime Lung (Young White Dragon)",
+  "type": "dragon",
+  "size": "grg",
+  "tokenW": 22,
+  "tokenH": 8,
+  "cr": 15,
+  "hp": 198,
+  "hpFormula": "12d20 + 72",
+  "ac": 18,
+  "abilities": {
+   "str": 26,
+   "dex": 18,
+   "con": 22,
+   "int": 16,
+   "wis": 16,
+   "cha": 18
+  },
+  "saves": [
+   "dex",
+   "con",
+   "wis"
+  ],
+  "skills": {
+   "prc": 1,
+   "ste": 1
+  },
+  "speed": {
+   "walk": 30,
+   "fly": 120,
+   "hover": true
+  },
+  "senses": {
+   "blindsight": 60,
+   "darkvision": 120
+  },
+  "languages": [
+   "draconic",
+   "common"
+  ],
+  "di": [
+   "cold"
+  ],
+  "ci": [],
+  "dr": [],
+  "align": "Lawful Evil",
+  "img": "rime-lung",
+  "bio": "<p><em>Duelist. Freezes crew to the deck.</em></p><p><strong>Young Dragon (life stage).</strong> A Zeshagu lung dragon of the Young stage: serpentine body, long legs, small spines along its back. It flies through its qi. Gargantuan; on the Atlas it is about 80 feet long; its flying token is 22 by 8 squares (55 by 20 feet).</p><p><strong>Disposition: Raider.</strong> Opens with its breath if charged, fights for two rounds, then flies into the nearest cloud tower and is gone. It leaves at once if it drops below half its hit points.</p>",
+  "spellDC": 18,
+  "spellAtk": 16,
+  "cantrip": "Ray of Frost",
+  "spells": [
+   "Misty Step",
+   "Sleet Storm"
+  ],
+  "items": [
+   {
+    "kind": "feat",
+    "name": "Young Dragon",
+    "desc": "<p><strong>Young Dragon (life stage).</strong> A Zeshagu lung dragon of the Young stage: serpentine body, long legs, small spines along its back. It flies through its qi. Gargantuan; on the Atlas it is about 80 feet long; its flying token is 22 by 8 squares (55 by 20 feet).</p>",
+    "act": null,
+    "icon": "icons/creatures/reptiles/dragon-horned-blue.webp",
+    "recharge": null
+   },
+   {
+    "kind": "feat",
+    "name": "Disposition: Raider",
+    "desc": "<p><strong>Disposition: Raider.</strong> Opens with its breath if charged, fights for two rounds, then flies into the nearest cloud tower and is gone. It leaves at once if it drops below half its hit points.</p>",
+    "act": null,
+    "icon": "icons/magic/movement/trail-streak-zigzag-yellow.webp",
+    "recharge": null
+   },
+   {
+    "kind": "attack",
+    "name": "Ice Claw",
+    "bonus": 16,
+    "reach": 10,
+    "dmg": "7d10",
+    "types": [
+     "cold"
+    ],
+    "desc": "<p><em>Melee Attack Roll:</em> +16, reach 10 ft. <em>Hit:</em> 38 (7d10) cold damage, and the target's Speed is halved until the end of its next turn.</p>",
+    "icon": "icons/magic/water/ice-crystal-white.webp",
+    "recharge": null,
+    "act": "action"
+   },
+   {
+    "kind": "attack",
+    "name": "Hoarfrost Breath",
+    "bonus": 16,
+    "reach": 60,
+    "dmg": "14d10",
+    "types": [
+     "cold"
+    ],
+    "desc": "<p>60-foot line, 10 feet wide. The dragon makes one attack roll (+16) against each creature in the line. <em>Hit:</em> 76 (14d10) cold damage, and the creature is encased in ice: it has the Restrained condition until a creature uses an action to break the ice, or it takes 10 or more fire damage. <em>Miss:</em> half damage.</p>",
+    "icon": "icons/magic/water/projectile-icecicle-glowing.webp",
+    "recharge": 5,
+    "act": "action"
+   },
+   {
+    "kind": "feat",
+    "name": "Frost Step",
+    "desc": "<p>The dragon flies up to 30 feet, and it can land on and cling to the hull or rigging.</p>",
+    "act": "bonus",
+    "icon": "icons/magic/water/snowflake-ice-blue-white.webp",
+    "recharge": null
+   },
+   {
+    "kind": "feat",
+    "name": "Tail Parry",
+    "desc": "<p>When a melee attack would hit the dragon, it adds 4 to its AC against that attack.</p>",
+    "act": "reaction",
+    "icon": "icons/equipment/shield/heater-steel-boss-red.webp",
+    "recharge": null
+   },
+   {
+    "kind": "feat",
+    "name": "Qi Spellcasting",
+    "desc": "<p>The dragon casts spells through its qi, needing no components (spell save DC 18, +16 to hit with spell attacks).</p><p><strong>At will:</strong> Ray of Frost</p><p><strong>1/day each:</strong> Misty Step, Sleet Storm</p>",
+    "act": "action",
+    "icon": "icons/magic/control/energy-stream-link-spiral-blue.webp",
+    "recharge": null
+   }
+  ]
+ },
+ {
+  "slug": "stormcavalry-phalanx",
+  "name": "Chyzen Stormcavalry Phalanx",
+  "type": "celestial",
+  "subtype": "Dragonborn",
+  "swarm": "med",
+  "size": "huge",
+  "tokenW": 8,
+  "tokenH": 8,
+  "cr": 19,
+  "hp": 237,
+  "hpFormula": "22d12 + 94",
+  "ac": 18,
+  "abilities": {
+   "str": 22,
+   "dex": 14,
+   "con": 22,
+   "int": 12,
+   "wis": 16,
+   "cha": 14
+  },
+  "saves": [
+   "str",
+   "con",
+   "wis"
+  ],
+  "skills": {},
+  "speed": {
+   "walk": 60,
+   "fly": 120,
+   "hover": false
+  },
+  "senses": {
+   "darkvision": 60
+  },
+  "languages": [
+   "draconic"
+  ],
+  "di": [
+   "lightning"
+  ],
+  "dr": [
+   "bludgeoning",
+   "piercing",
+   "slashing"
+  ],
+  "drBypass": [
+   "mgc"
+  ],
+  "ci": [
+   "charmed",
+   "frightened",
+   "grappled",
+   "paralyzed",
+   "petrified",
+   "prone",
+   "restrained"
+  ],
+  "align": "Lawful Neutral",
+  "img": "stormcavalry-phalanx",
+  "bio": "<p>A disciplined block of Chyzen samurai mounted on storm-bred kirin, advancing as one body of steel and thunder. The air hums with restrained lightning. They do not break formation.</p><p><strong>Disposition: Formation.</strong> Rides through the ship in straight lines and never splits up. Withdraws with the dragons, or when it drops below half its hit points.</p><p>On the Atlas it fills its 20 by 20 foot swarm space (8 by 8 squares).</p>",
+  "items": [
+   {
+    "kind": "feat",
+    "name": "Disposition: Formation",
+    "desc": "<p><strong>Disposition: Formation.</strong> Rides through the ship in straight lines and never splits up. Withdraws with the dragons, or when it drops below half its hit points.</p>",
+    "act": null,
+    "icon": "icons/magic/movement/chevrons-down-yellow.webp",
+    "recharge": null
+   },
+   {
+    "kind": "feat",
+    "name": "Swarm",
+    "desc": "<p>The phalanx can move through Large or smaller spaces. It can't regain hit points or gain temporary hit points. Its damage is halved while it has half its hit points or fewer.</p>",
+    "act": null,
+    "icon": "icons/environment/people/charge.webp",
+    "recharge": null
+   },
+   {
+    "kind": "feat",
+    "name": "Disciplined Formation",
+    "desc": "<p>The phalanx can't be knocked Prone and can't be forcibly moved unless the effect could move a Gargantuan creature.</p>",
+    "act": null,
+    "icon": "icons/equipment/shield/oval-wooden-boss-steel.webp",
+    "recharge": null
+   },
+   {
+    "kind": "feat",
+    "name": "Storm Discipline",
+    "desc": "<p>A creature that ends its turn within 30 feet of the phalanx takes 15 (3d10) lightning damage.</p>",
+    "act": null,
+    "icon": "icons/magic/lightning/orb-ball-blue.webp",
+    "recharge": null
+   },
+   {
+    "kind": "attack",
+    "name": "Lance Rank",
+    "bonus": 16,
+    "reach": 10,
+    "dmg": "4d10 + 8",
+    "types": [
+     "piercing"
+    ],
+    "desc": "<p><em>Melee Attack Roll:</em> +16, reach 10 ft. <em>Hit:</em> 30 (4d10 + 8) piercing damage.</p>",
+    "icon": "icons/weapons/polearms/spear-flared-steel.webp",
+    "recharge": null,
+    "act": "action"
+   },
+   {
+    "kind": "attack",
+    "name": "Thunder Charge",
+    "bonus": 16,
+    "reach": 10,
+    "dmg": "11d10",
+    "types": [
+     "piercing",
+     "lightning"
+    ],
+    "desc": "<p>The phalanx flies up to 120 feet in a straight line and can pass through creatures' spaces. It makes one Lance Rank attack roll (+16) against each creature whose space it passes through. <em>Hit:</em> 60 (11d10) piercing and lightning damage, and the creature has the Prone condition and is pushed 10 feet in the direction of the charge, which can carry it over the rail. <em>Miss:</em> half damage.</p>",
+    "icon": "icons/magic/lightning/bolt-strike-forked-blue.webp",
+    "recharge": 5,
+    "act": "action"
+   },
+   {
+    "kind": "feat",
+    "name": "Rolling Momentum",
+    "desc": "<p>If the phalanx used Thunder Charge this turn, creatures it hit have Disadvantage on their next attack roll against it.</p>",
+    "act": null,
+    "icon": "icons/skills/movement/arrows-up-trio-red.webp",
+    "recharge": null
+   },
+   {
+    "kind": "feat",
+    "name": "Reform",
+    "desc": "<p>The phalanx wheels and flies up to 30 feet. It doesn't provoke Opportunity Attacks.</p>",
+    "act": "bonus",
+    "icon": "icons/skills/movement/arrow-upward-yellow.webp",
+    "recharge": null
+   },
+   {
+    "kind": "feat",
+    "name": "Shield Wall",
+    "desc": "<p>When the phalanx is hit by a ranged attack, it adds 3 to its AC against that attack.</p>",
+    "act": "reaction",
+    "icon": "icons/equipment/shield/round-wooden-boss-steel-brown.webp",
+    "recharge": null
+   }
+  ]
+ },
+ {
+  "slug": "cinder-lung-adult",
+  "name": "Adult Cinder Lung (Red Dragon)",
+  "type": "dragon",
+  "size": "grg",
+  "tokenW": 36,
+  "tokenH": 12,
+  "cr": 18,
+  "hp": 474,
+  "hpFormula": "26d20 + 201",
+  "ac": 22,
+  "abilities": {
+   "str": 28,
+   "dex": 14,
+   "con": 26,
+   "int": 18,
+   "wis": 16,
+   "cha": 22
+  },
+  "saves": [
+   "dex",
+   "con",
+   "wis",
+   "cha"
+  ],
+  "skills": {
+   "prc": 1
+  },
+  "speed": {
+   "walk": 40,
+   "fly": 120,
+   "hover": true
+  },
+  "senses": {
+   "blindsight": 60,
+   "darkvision": 120
+  },
+  "languages": [
+   "draconic",
+   "common"
+  ],
+  "di": [
+   "fire"
+  ],
+  "dr": [],
+  "ci": [],
+  "align": "Lawful Evil",
+  "img": "cinder-lung-adult",
+  "spellDC": 19,
+  "spellAtk": 17,
+  "cantrip": "Fire Bolt",
+  "spells": [
+   "Scorching Ray",
+   "Fireball",
+   "Wall of Fire",
+   "Flame Strike"
+  ],
+  "epic": true,
+  "bio": "<p><em>Epic Boss. The lighthouse dragon.</em></p><p><strong>Adult Dragon (life stage).</strong> A Zeshagu lung dragon of the Adult stage, about 125 feet long. Colossal; its flying token on the Atlas is 36 by 12 squares (90 by 30 feet). Flies without effort.</p>",
+  "items": [
+   {
+    "kind": "feat",
+    "name": "Init 10 (Epic Boss)",
+    "desc": "<p>The dragon does not roll initiative. On initiative count 10 it rolls its recharges, moves up to its Speed and takes one action. After each player character's turn it may take one Response. On its own turn it only moves and acts as above.</p>",
+    "act": null,
+    "icon": "icons/magic/time/clock-stopwatch-white-blue.webp",
+    "recharge": null
+   },
+   {
+    "kind": "feat",
+    "name": "Epic Boss Resistance",
+    "desc": "<p>When the dragon would suffer an effect, it rolls a d20. On an 11 or higher, the effect ends.</p>",
+    "act": null,
+    "icon": "icons/magic/defensive/shield-barrier-glowing-triangle-orange.webp",
+    "recharge": null
+   },
+   {
+    "kind": "feat",
+    "name": "Disposition: Lighthouse Hunter",
+    "desc": "<p>Fights within sight of the lighthouse. Burns the sails and the helm first, then whoever hurt it last. Never leaves the fight while the Atlas flies.</p>",
+    "act": null,
+    "icon": "icons/magic/fire/flame-burning-eye.webp",
+    "recharge": null
+   },
+   {
+    "kind": "feat",
+    "name": "Cracked Kiln",
+    "desc": "<p>While Bloodied, the dragon's scales split and glow, and Kiln Breath recharges on a 4-6.</p>",
+    "act": null,
+    "icon": "icons/magic/fire/explosion-embers-evade-silhouette.webp",
+    "recharge": null
+   },
+   {
+    "kind": "attack",
+    "name": "Furnace Maw",
+    "bonus": 17,
+    "reach": 15,
+    "dmg": "9d10 + 1",
+    "types": [
+     "fire"
+    ],
+    "desc": "<p>The dragon moves up to 10 feet. <em>Melee Attack Roll:</em> +17, reach 15 ft. <em>Hit:</em> 50 (9d10 + 1) fire damage.</p>",
+    "icon": "icons/creatures/abilities/mouth-teeth-fire-orange.webp",
+    "recharge": null,
+    "act": "action"
+   },
+   {
+    "kind": "save",
+    "name": "Kiln Breath",
+    "ab": "dex",
+    "dc": 19,
+    "dmg": "18d10 + 1",
+    "types": [
+     "fire"
+    ],
+    "desc": "<p>The dragon moves up to 10 feet and breathes a 90-foot cone. Dexterity saving throw, DC 19. <em>Failure:</em> 100 (18d10 + 1) fire damage, and the creature is Seared: it can't regain hit points above half its hit point maximum until it finishes a Long Rest (<em>Lesser Restoration</em>, or a medic's kit and a DC 17 Medicine check, ends it). <em>Success:</em> half damage only.</p><p>The deck, sails and rigging in the cone catch fire. A creature that starts its turn in a burning 5-foot square takes 22 (5d8) fire damage. A creature puts out one square with an action. Burning squares spread 5 feet at the end of each round until put out.</p>",
+    "onSave": "half",
+    "icon": "icons/magic/fire/beam-jet-stream-embers.webp",
+    "recharge": 5,
+    "tmpl": [
+     "cone",
+     90
+    ],
+    "act": "action"
+   },
+   {
+    "kind": "feat",
+    "name": "Tail Sweep (Response)",
+    "desc": "<p>The dragon moves up to 10 feet. One creature within 20 feet takes 25 (5d10 - 2) bludgeoning damage and is pushed 10 feet.</p>",
+    "act": "response",
+    "icon": "icons/creatures/abilities/tail-strike-bone-orange.webp",
+    "recharge": null
+   },
+   {
+    "kind": "feat",
+    "name": "Ember Rain (Response)",
+    "desc": "<p>The dragon moves up to 10 feet. Three 10-foot squares within 120 feet catch fire as Kiln Breath; each creature in them makes a DC 19 Dexterity saving throw, taking 25 (5d10 - 2) fire damage on a failure or half on a success.</p>",
+    "act": "response",
+    "icon": "icons/magic/fire/projectile-meteor-salvo-strong-red.webp",
+    "recharge": 5
+   },
+   {
+    "kind": "feat",
+    "name": "Qi Spellcasting",
+    "desc": "<p>The dragon moves up to 10 feet and casts a spell through its qi, needing no components (spell save DC 19, +17 to hit with spell attacks).</p><p><strong>At will:</strong> Fire Bolt</p><p><strong>1/day each:</strong> Scorching Ray, Fireball, Wall of Fire, Flame Strike</p>",
+    "act": "action",
+    "icon": "icons/magic/control/energy-stream-link-spiral-blue.webp",
+    "recharge": null
+   }
+  ]
+ }
+]
